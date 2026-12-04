@@ -1,0 +1,37 @@
+{
+  "username": "weestardust",
+  "greeting": "Olá. Hello, como diriam os gringos! 🧙",
+  "location": "São Paulo, Brasil",
+  "coordinates": "23°44′11″S · 46°51′53″W",
+
+  "social": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/weestardust" },
+    { "label": "Spotify", "icon": "spotify", "url": "https://open.spotify.com/user/weslleygoncalves1901" },
+    { "label": "Pixieset", "glyph": "P", "url": "https://seewframes.mypixieset.com" }
+  ],
+
+  "about": [
+    { "cmd": "whoami", "out": "weestardust" },
+    { "cmd": "cat localizacao.txt", "out": "São Paulo, Brasil" }
+  ],
+
+  "stack": [
+    { "name": "Python", "icon": "python", "color": "#3776AB" },
+    { "name": "PHP", "icon": "php", "color": "#777BB4" },
+    { "name": "HTML", "icon": "html5", "color": "#E34F26" },
+    { "name": "CSS", "icon": "css", "color": "#663399" },
+    { "name": "JavaScript", "icon": "javascript", "color": "#F7DF1E" },
+    { "name": "C#", "icon": "csharp", "color": "#512BD4" },
+    { "name": "MySQL", "icon": "mysql", "color": "#4479A1" },
+    { "name": "Node.js", "icon": "nodedotjs", "color": "#5FA04E" },
+    { "name": "Vite", "icon": "vite", "color": "#646CFF" },
+    { "name": "Git", "icon": "git", "color": "#F05032" }
+  ],
+
+  "privateRepos": 12,
+
+  "projects": [
+    { "repo": "blackjackweb", "description": "Blackjack para jogar no navegador" },
+    { "repo": "CadCrud", "description": "CRUD de cadastro em C# com SQL" }
+  ]
+}
